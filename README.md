@@ -1,0 +1,2 @@
+# -Cyclistic-Bike-Share-Analysis-Members-vs.-Casual-Riders
+Cyclistic, a Chicago-based bike-share program, sells two types of passes: annual memberships and single-ride/full-day passes (casual riders). The marketing team wants to understand how the two groups use the service differently, in order to design a campaign that converts more casual riders into annual members — a cheaper, more reliable revenue.
